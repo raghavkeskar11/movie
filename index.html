@@ -1,0 +1,47 @@
+<html lang="en">
+<head>
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class = "title">
+    <h2>🐍 Snake Game 🐍</h2>
+    
+    <marquee scrollamount="30"><img src="food.png" width="70" height="70">      🐍</marquee>
+    </div>
+    <br></br>
+    <br></br>
+    <br></br>
+    <div class="settings">
+    <h3>Food Settings</h3>
+    <p>Would you like your apple to be a block or an image?</p>
+    <select id="food-type">
+    <option value="image">Image</option>
+    <option value="block">Block</option>
+    </select>
+    <h3>Snake Settings</h3>
+    <p>What color would you like for your snake to be?</p>
+    <select id="snake-type">
+    <option value="green">Green</option>
+    <option value="red">Red</option>
+    <option value="black">Black</option>
+    <option value="rainbow">Rainbow</option>
+    <option value="gray">Gray</option>
+    </select>
+    <h3>Speed Settings</h3>
+    <p>What speed do you want your snake to be?</p>
+    <select id="speed">
+    <option value="medium">Medium</option>
+    <option value="fast">Fast</option>
+    <option value="slow">Slow</option>
+    </select>
+    <br>
+    <br>
+    </div>
+    <canvas id="snake" width="608" height="608"></canvas>
+    <!-- tag to create a canvas, which is a place you can draw graphics using js -->
+
+
+    <script src="script.js"></script>
+</body>
+</html>
